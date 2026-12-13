@@ -1,3 +1,5 @@
+This fork includes an unofficial [Hardcore SK 1.7 orbital-start compatibility patch](HSK-1.7.md).
+
 Join Radian Helix Media Discord server to discuss Save Our Ship 2. Invite link: https://discord.gg/GK7nqgu 
 
 Save Our Ship 2 is an unofficial expansion for RimWorld. Build a liveable spaceship and continue your colonists' stories in orbit - engaging in ship-to-ship combat with pirates, searching derelicts for treasure, and perhaps even discovering a phenomenal cosmic secret or two! SoS2 includes two custom endings: build the Johnson-Tanaka drive to transport your colonists to a different rimworld for a New Game+ experience, or evolve one your colonists to machine godhood using the Archotech Spore.

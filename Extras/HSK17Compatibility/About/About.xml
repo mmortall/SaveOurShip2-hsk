@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <name>Save Our Ship 2 - Hardcore SK 1.7 Compatibility</name>
+  <author>mmortall</author>
+  <packageId>mmortall.sos2.hsk17</packageId>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <description>Updates the orbital starting supplies for Hardcore SK's Combat Extended weapons.</description>
+  <modDependencies>
+    <li>
+      <packageId>kentington.saveourship2</packageId>
+      <displayName>Save Our Ship 2</displayName>
+    </li>
+    <li>
+      <packageId>ceteam.combatextended</packageId>
+      <displayName>Combat Extended</displayName>
+    </li>
+    <li>
+      <packageId>skyarkhangel.hsk</packageId>
+      <displayName>Hardcore SK Core</displayName>
+    </li>
+  </modDependencies>
+  <loadAfter>
+    <li>kentington.saveourship2</li>
+    <li>ceteam.combatextended</li>
+    <li>skyarkhangel.hsk</li>
+  </loadAfter>
+</ModMetaData>
