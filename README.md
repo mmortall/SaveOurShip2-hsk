@@ -1,5 +1,13 @@
 This fork includes an unofficial [Hardcore SK 1.7 orbital-start compatibility patch](HSK-1.7.md).
 
+## Совместимость с Hardcore SK 1.7
+
+В сценариях **Derelict Ship** и **Dungeon** Combat Extended добавлял в стартовый набор патроны .44 Magnum FMJ. В HSK этого типа патронов нет, поэтому игра выдавала ошибку при загрузке сценария, а Colt M1911 оставался без подходящих стартовых патронов из этого набора.
+
+Патч заменяет эту позицию на **60 патронов .45 ACP FMJ** в каждом сценарии, сохраняя исходное количество. Он загружается после Combat Extended и Hardcore SK Core. [Инструкция по установке](HSK-1.7.md)
+
+В игре проверили старт обоих сценариев и наличие .45 ACP в стартовом наборе. На подготовленном корабле проверили взлёт с колонии, выход на орбиту, космический бой и загрузку послебоевого сейва. На полном тестовом профиле HSK экипаж провёл на орбите три игровых дня без отладочного вмешательства в симуляцию. Колонисты ели, спали и работали, отопление и жизнеобеспечение держались. После обновления SoS2 и пересборки DLL этот сейв снова загрузился и отработал ещё 1 800 тиков.
+
 Join Radian Helix Media Discord server to discuss Save Our Ship 2. Invite link: https://discord.gg/GK7nqgu 
 
 Save Our Ship 2 is an unofficial expansion for RimWorld. Build a liveable spaceship and continue your colonists' stories in orbit - engaging in ship-to-ship combat with pirates, searching derelicts for treasure, and perhaps even discovering a phenomenal cosmic secret or two! SoS2 includes two custom endings: build the Johnson-Tanaka drive to transport your colonists to a different rimworld for a New Game+ experience, or evolve one your colonists to machine godhood using the Archotech Spore.
